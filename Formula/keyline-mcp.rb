@@ -2,9 +2,9 @@
 class KeylineMcp < Formula
   desc "Design engine for AI agents: images at every size, no Chrome, 2× fewer tokens"
   homepage "https://keyline.dev"
-  url "https://github.com/keyline-dev/keyline/releases/download/v0.8.0/keyline-mcp-v0.8.0-macos-arm64.tar.gz"
-  version "0.8.0"
-  sha256 "850cc6c4b630890bf4ecc174bc9622354b20cab799c640d1d68f577a53374ccc"
+  url "https://github.com/keyline-dev/keyline/releases/download/v0.8.1/keyline-mcp-v0.8.1-macos-arm64.tar.gz"
+  version "0.8.1"
+  sha256 "0f7603f24bbcc4b4823989bddc191d2029d0034f66abc5c6d7ae5238f1973661"
   license :cannot_represent
 
   depends_on arch: :arm64
